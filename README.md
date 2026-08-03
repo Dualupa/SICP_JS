@@ -1,7 +1,25 @@
 # SICP_JS
-A 2D puzzle-platformer portal game titled *Exit Protocol*.  
+<img width="964" height="998" alt="1754067326398" src="https://github.com/user-attachments/assets/927e352c-61b7-4a06-a660-b253f1f44281" />
+<img width="964" height="1072" alt="1754067326135" src="https://github.com/user-attachments/assets/23c9c679-8bbd-42bb-9133-71458bb7dfc3" />
+
+A 2D puzzle-platformer game titled *Exit Protocol* developed during the NUS School of Computing Workshop.
+
 Your goal: Get the ticket and reach the exit with it!
 
+## Project Overview
+- Environment: NUS Playground (Source language)
+- Development tools: ChatGPT, Claude, Cursor
+- Team communication: WhatsApp
+- My role: I focused on how the game works rather than how the game looks.
+  - Designed and implemented the portal system.
+  - Designed and implemented the button–door interaction system.
+  - Implemented the overall game logic and map structure.
+  - Created button and door assets.
+  - Coordinated the overall system flow and team workflow.
+
+-  Other Contributions
+    -  Other team members contributed to tutorial development, level design, character design, and some visual assets and effects.
+ 
 ## How to Run the Game
 
 1. Open the [Source Academy Playground](https://sourceacademy.org/playground).
