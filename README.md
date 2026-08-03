@@ -52,3 +52,11 @@ Other team members contributed to:
    - `F`: Pick up or drop objects  
    - `Q`: Restart current stage  
    - `N`: Skip to next level
+
+## Additional Resources
+
+- Button and door assets:
+  https://github.com/Dualupa/button-door
+
+- Sound assets:
+  https://github.com/Dualupa/sounds
