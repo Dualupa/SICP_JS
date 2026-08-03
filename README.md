@@ -7,18 +7,29 @@ A 2D puzzle-platformer game titled *Exit Protocol* developed during the NUS Scho
 Your goal: Get the ticket and reach the exit with it!
 
 ## Project Overview
+
 - Environment: NUS Playground (Source language)
 - Development tools: ChatGPT, Claude, Cursor
 - Team communication: WhatsApp
-- My role: I focused on how the game works rather than how the game looks.
-  - Designed and implemented the portal system.
-  - Designed and implemented the button–door interaction system.
-  - Implemented the overall game logic and map structure.
-  - Created button and door assets.
-  - Coordinated the overall system flow and team workflow.
 
--  Other Contributions
-    -  Other team members contributed to tutorial development, level design, character design, and some visual assets and effects.
+### My Contributions
+
+- Designed and implemented the portal system.
+- Designed and implemented the button–door interaction system.
+- Implemented the playable maps based on the team’s puzzle and level designs.
+- Created the button and door assets.
+- Integrated the core gameplay systems into the overall game flow.
+- Coordinated task allocation based on each team member’s strengths.
+
+### Team Contributions
+
+Other team members contributed to:
+
+- Puzzle and level design
+- Tutorial development
+- Level-transition screens
+- Character design
+- Additional visual assets and effects
  
 ## How to Run the Game
 
